@@ -107,25 +107,17 @@ Recommended companion skills to stack alongside `unslop-your-build`:
 
 ## Quick Install
 
-Install [`skill/SKILL.md`](skill/SKILL.md) directly with `curl` (no manual clone needed), or copy it from a local clone:
+Install [`skill/SKILL.md`](skill/SKILL.md) into your AI coding agents with one command:
 
-### Claude Code
 ```bash
-mkdir -p ~/.claude/skills/unslop-your-build && curl -fsSL https://raw.githubusercontent.com/aadisthunder/unslop-your-build/main/skill/SKILL.md -o ~/.claude/skills/unslop-your-build/SKILL.md
+npx unslop-your-build
 ```
 
-### Cursor
-```bash
-mkdir -p ~/.cursor/skills/unslop-your-build && curl -fsSL https://raw.githubusercontent.com/aadisthunder/unslop-your-build/main/skill/SKILL.md -o ~/.cursor/skills/unslop-your-build/SKILL.md
-```
+Automatically detects **Claude Code**, **Cursor**, **Google Antigravity**, and **Codex**, or target specific environments with flags:
 
-### Google Antigravity
-```bash
-mkdir -p ~/.gemini/config/skills/unslop-your-build && curl -fsSL https://raw.githubusercontent.com/aadisthunder/unslop-your-build/main/skill/SKILL.md -o ~/.gemini/config/skills/unslop-your-build/SKILL.md
-```
-
-### Any Project (`AGENTS.md` / `CLAUDE.md`)
-Copy [`skill/SKILL.md`](skill/SKILL.md) directly into your repository's root `AGENTS.md` or `.cursorrules`.
+- `npx unslop-your-build --all` — Install everywhere
+- `npx unslop-your-build --claude` · `--cursor` · `--antigravity` · `--codex` · `--project` — Target one setup
+- **Manual:** Copy [`skill/SKILL.md`](skill/SKILL.md) into your project's `AGENTS.md`, `CLAUDE.md`, or `.cursorrules`
 
 ---
 

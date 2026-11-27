@@ -1,0 +1,39 @@
+{
+  "name": "unslop-your-build",
+  "version": "1.0.0",
+  "description": "Universal AI agent guardrail skill that pauses and blocks recognizable UI slop (purple gradients, card grids, glassmorphism, hero pill badges). Pairs with Impeccable & Frontend Design.",
+  "bin": {
+    "unslop-your-build": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "antigravity",
+    "codex",
+    "ui-design",
+    "anti-slop",
+    "tailwind-css",
+    "frontend"
+  ],
+  "author": "Aaditya Parkash <aadityaparkash.india@gmail.com> (https://github.com/aadisthunder)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aadisthunder/unslop-your-build.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aadisthunder/unslop-your-build/issues"
+  },
+  "homepage": "https://github.com/aadisthunder/unslop-your-build#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
